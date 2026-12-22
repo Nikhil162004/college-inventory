@@ -11,7 +11,7 @@
     "alerts": "node scripts/alerts.js",
     "test": "node scripts/run-tests.js"
   },
-  "license": "UNLICENSED",
+  "license": "MIT",
   "description": "Inventory register for a college: equipment, labs, QR labels and problem reports.",
   "dependencies": {
     "better-sqlite3": "^12.11.1",
